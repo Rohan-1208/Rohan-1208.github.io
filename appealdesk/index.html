@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AppealDesk</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://*.supabase.co; form-action 'none'; base-uri 'none'">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="lost" role="alert" hidden></div>
+<div id="login" hidden><form><h1>Send files to your tablet</h1><p>Sign in with the same details as on the tablet.</p>
+<label>Email<input id="em" type="email" autocomplete="username" required></label><label>Password<input id="pw" type="password" autocomplete="current-password" required></label>
+<label>Passphrase that locks the files<input id="pp" type="password" autocomplete="off" required></label>
+<label class="keep"><input type="checkbox" id="keep">Stay signed in on this PC. Only on your own PC.</label>
+<button class="btn">Sign in</button><div class="err" role="alert"></div></form></div>
+<div id="app" hidden><section id="left"><div id="tabs" role="tablist"></div><div id="shelf"><div id="tools"><input id="q" placeholder="Find a case" aria-label="Find a case"><button class="btn" id="new">New case</button></div><div id="list"></div><div id="foot"><span></span><button id="out">Sign out</button></div></div></section><main id="file"></main></div>
+<div id="queue" role="status" hidden><button id="qx">Close</button><b></b><div id="bar"><i></i></div><small></small></div>
+<dialog id="dlg"><form method="dialog"><h2></h2><label>Client<input name="client" required></label><div class="two"><label>Court<select name="court"><option>GSTAT</option><option>ITAT</option><option>Other</option></select></label><label>Appeal number<input name="no"></label><label>Year or period<input name="year"></label><label>Bench<input name="bench"></label><label>PAN or GSTIN<input name="pan"></label><label>Next hearing<input name="next" type="date"></label></div><div class="err" role="alert"></div><div class="end"><button type="button" class="btn quiet" id="no">Cancel</button><button class="btn" value="ok">Save case</button></div></form></dialog>
+<input type="file" id="pf" multiple hidden><input type="file" id="pd" webkitdirectory hidden>
+<script src="app.js"></script></body></html>
